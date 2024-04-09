@@ -1,4 +1,4 @@
-## 1. sHDL installation
+# 1. sHDL installation
 
 To install the latest version of `sHDL` package via Github, run the following commands in `R`:
 
@@ -13,9 +13,9 @@ The `data.table` package is also required for this example:
 install.packages('data.table')
 ```
 
-## 2. Data preparation
+# 2. Data preparation
 
-### 2.1 Pre-computed LD reference panels
+## 2.1 Pre-computed LD reference panels
 
 There are **three** publically available pre-computed **autosome** LD reference panels for the **European-ancestry** population (**335,265 Genomic British individuals in UK Biobank**) from `HDL`:
 
@@ -49,7 +49,7 @@ Here, we illustrate the usage of sHDL with the **QCed UK Biobank Axiom Array SNP
   tar -xvf /your/path/to/UKB_array_SVD_eigen90_extraction.tar.gz
   ```
 
-### 2.2 GWAS summary statistics
+## 2.2 GWAS summary statistics
 
 You can test with the dataset from `HDL` directly:
 
@@ -107,7 +107,7 @@ Or you can prepare your data as following:
 
 **Notice**: `sHDL` automatically aligns `A1` allele between input GWAS summary statistics and LD reference panel, so **further data wrangling can be skipped**.
 
-### 2.3 Annotation
+## 2.3 Annotation
 
 In this example, we will create a binary annotation of all genes based on the gene locations (hg19).
 
@@ -165,7 +165,7 @@ In this example, we will create a binary annotation of all genes based on the ge
 
 **Notice**: `sHDL` will automatically align `D` to the LD reference panel according to `rsid`, and set the weights of missing variants in the LD reference panel to **ZERO**.
 
-## 3. Run sHDL
+# 3. Run sHDL
 
 ```R
 library(sHDL)
@@ -213,7 +213,7 @@ Time difference of 2.521161 mins
 
 
 
-## 4. Results of sHDL
+# 4. Results of sHDL
 
 ```R
 str(res)
